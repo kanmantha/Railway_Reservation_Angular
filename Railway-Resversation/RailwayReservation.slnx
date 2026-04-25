@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AngularProject/AngularProject.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="RailwayAPI/RailwayAPI.csproj" />
+</Solution>
