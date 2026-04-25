@@ -1,0 +1,70 @@
+<div class="search-container">
+  <h2>Search Trains</h2>
+  <div class="search-form">
+    <div class="form-group">
+      <label>From</label>
+      <select [(ngModel)]="search.sourceStation" required>
+        <option value="">Select Source</option>
+        @for (station of stations; track station) {
+          <option [value]="station">{{ station }}</option>
+        }
+      </select>
+    </div>
+    <div class="form-group">
+      <label>To</label>
+      <select [(ngModel)]="search.destinationStation" required>
+        <option value="">Select Destination</option>
+        @for (station of stations; track station) {
+          <option [value]="station">{{ station }}</option>
+        }
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Date</label>
+      <input type="date" [(ngModel)]="search.date" [min]="minDate" required>
+    </div>
+    <button (click)="searchTrains()" [disabled]="!isValid()">Search Trains</button>
+  </div>
+
+  @if (trains.length === 0 && search.sourceStation && search.destinationStation && search.date) {
+    <div class="no-results">
+      <p>No trains found for this route. Try a different date.</p>
+    </div>
+  }
+
+  @if (trains.length > 0) {
+    <div class="results">
+      <h3>Available Trains</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Train No</th>
+            <th>Train Name</th>
+            <th>Departure</th>
+            <th>Arrival</th>
+            <th>Available Seats</th>
+            <th>Fare (₹)</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (train of trains; track train.trainId) {
+            <tr>
+              <td>{{ train.trainNumber }}</td>
+              <td>{{ train.trainName }}</td>
+              <td>{{ train.departureTime }}</td>
+              <td>{{ train.arrivalTime }}</td>
+              <td>{{ train.availableSeats }}</td>
+              <td>₹{{ train.fare }}</td>
+              <td>
+                <button (click)="selectTrain(train)" [disabled]="train.availableSeats === 0">
+                  {{ train.availableSeats > 0 ? 'Book' : 'Full' }}
+                </button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>

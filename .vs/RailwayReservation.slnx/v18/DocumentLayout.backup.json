@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Railway_Reservation_Angular\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7750A768-E8ED-B705-1773-33B7B8F4BB40}|RailwayAPI\\RailwayAPI.csproj|g:\\railway_reservation_angular\\railwayapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7750A768-E8ED-B705-1773-33B7B8F4BB40}|RailwayAPI\\RailwayAPI.csproj|solutionrelative:railwayapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\Railway_Reservation_Angular\\RailwayAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "RailwayAPI\\appsettings.json",
+              "ToolTip": "G:\\Railway_Reservation_Angular\\RailwayAPI\\appsettings.json",
+              "RelativeToolTip": "RailwayAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-25T00:15:10.318Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
